@@ -393,7 +393,7 @@ select:focus {
   place-items: center;
   width: 42px;
   height: 42px;
-  border-radius: 999px;
+  border-radius: 16px;
   border: 1px solid var(--stroke);
   background: var(--card-strong);
   color: var(--fg);
@@ -641,6 +641,7 @@ h1.title-default {
   text-transform: uppercase;
   opacity: 0.7;
   margin-right: 0.35rem;
+  
 }
 
 .item__label {
@@ -653,9 +654,9 @@ h1.title-default {
 .icon-button {
   display: grid;
   place-items: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 999px;
+  width: 48px;
+  height: 32px;
+  border-radius: 6px;
   border: 1px solid var(--stroke);
   background: var(--card-strong);
   color: var(--fg);
@@ -664,4 +665,14 @@ h1.title-default {
 
 .icon-button:hover {
   border-color: rgba(233, 122, 53, 0.38);
+}
+
+.button-close {
+  padding: 0.25rem 1rem;
+  font-size: 0.7rem;
+}
+
+.button-edit {
+  display: flex;
+  justify-content: flex-end;
 }

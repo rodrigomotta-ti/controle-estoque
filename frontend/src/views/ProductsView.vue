@@ -109,7 +109,7 @@ onMounted(loadProducts)
   <AppShell>
     <section class="page-header">
       <div>
-        <p class="eyebrow">Produtos</p>
+        <p class="eyebrow"><strong>Produtos</strong></p>
       </div>
     </section>
 

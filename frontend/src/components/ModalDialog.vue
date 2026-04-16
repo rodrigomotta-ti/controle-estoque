@@ -18,7 +18,7 @@ function onBackdropClick(event) {
     <div class="modal__panel" :class="{ 'modal__panel--compact': props.compact }">
       <header class="modal__header" :class="{ 'modal__header--compact': props.compact }">
         <h3>{{ title }}</h3>
-        <button class="button button--ghost" type="button" @click="emit('close')">Fechar</button>
+        <button class="button button--ghost button-close" type="button" @click="emit('close')"><strong>X</strong></button>
       </header>
       <div class="modal__content" :class="{ 'modal__content--compact': props.compact }">
         <slot />

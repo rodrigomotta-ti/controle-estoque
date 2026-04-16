@@ -59,7 +59,7 @@ onMounted(loadProducts)
   <AppShell>
     <section class="page-header">
       <div>
-        <p class="eyebrow">Gestão de estoque</p>
+        <p class="eyebrow"><strong>Gestão de estoque</strong></p>
       </div>
     </section>
 
