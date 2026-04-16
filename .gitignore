@@ -1,0 +1,12 @@
+.dotnet/
+.vs/
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+logs/
